@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>3 Blossoms Cafe | Urban Oasis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#304700",
+                        "parchment": "#F5F5DC",
+                        "background-light": "#F5F5DC",
+                        "background-dark": "#1d230f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            background: rgba(245, 245, 220, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .blob-mask {
+            border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+        }
+        .blob-mask-alt {
+            border-radius: 70% 30% 46% 54% / 30% 29% 71% 70%;
+        }
+        .blob-mask-alt-2 {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 transition-colors duration-300">
+<!-- Header / Nav -->
+<div class="fixed top-0 left-0 right-0 z-50 flex justify-center p-6">
+<header class="glass-nav flex h-16 w-full max-w-[1200px] items-center justify-between rounded-full border border-white/20 px-8 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[18px]">local_florist</span>
+</div>
+<h2 class="font-serif text-xl font-bold tracking-tight text-primary">3 Blossoms</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-primary/80 hover:text-primary transition-colors" href="#lab">The Matcha Lab</a>
+<a class="text-sm font-medium text-primary/80 hover:text-primary transition-colors" href="#slow-down">Slow Down</a>
+<a class="text-sm font-medium text-primary/80 hover:text-primary transition-colors" href="#menu">Menu</a>
+<a class="text-sm font-medium text-primary/80 hover:text-primary transition-colors" href="#location">Location</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-white shadow-lg transition-transform active:scale-95">
+                    Order Now
+                </button>
+</div>
+</header>
+</div>
+<main class="pt-28">
+<!-- Hero Section -->
+<section class="mx-auto max-w-[1280px] px-6 py-12 md:py-20">
+<div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+<div class="relative order-2 lg:order-1">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-[4rem] shadow-2xl bg-center bg-cover" data-alt="Close up of bubbling artisan green matcha tea with froth" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDyZRaPL7DwhTuk7P2-mMwpQ-9lD3G5NHL_4HsQZTelOWqLzSh4XGqO40FzD_kqZwLFq7e5GJS1w-81Jh2_45Rq325NHqZ7_v8ynwq2Ss62hC15evhizSKvVwQsKKm0l427i-Hnvpy_9KxCL9sIfdNuQLxC_uY_H0LJ40qFitpdTTZGUwrMNgJjpv6TS4DxSMNINoJmP-MmkVyM_ellVTjqd5VgiGiyykIvA5YdYhelkk46ZslN4EeIexG5zX2Dy4M00oD78Bsff42U');">
+</div>
+<div class="absolute -bottom-6 -right-6 flex h-32 w-32 items-center justify-center rounded-full bg-primary text-white shadow-xl">
+<span class="text-center text-xs font-bold uppercase tracking-widest">Est.<br/>2024</span>
+</div>
+</div>
+<div class="order-1 flex flex-col gap-8 lg:order-2 lg:pl-12">
+<div class="flex flex-col gap-4">
+<span class="text-xs font-bold uppercase tracking-[0.3em] text-primary/60">Modern Eclectic Tea House</span>
+<h1 class="font-serif text-6xl font-black leading-[1.1] text-primary md:text-7xl">
+                            Not Your <br/>Average <br/><span class="italic">Tea House</span>
+</h1>
+<p class="max-w-md text-lg leading-relaxed text-primary/70">
+                            An urban oasis for the modern soul. Experience handcrafted matcha and botanical infusions in a space designed for clarity and connection.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex h-14 min-w-[180px] items-center justify-center rounded-full bg-primary px-8 text-base font-bold text-white shadow-xl transition-all hover:opacity-90">
+                            Explore Menu
+                        </button>
+<button class="flex h-14 items-center justify-center rounded-full border-2 border-primary/20 bg-transparent px-8 text-base font-bold text-primary transition-all hover:bg-primary/5">
+                            Our Story
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- The Matcha Lab (Carousel) -->
+<section class="bg-white/30 py-24 dark:bg-black/10" id="lab">
+<div class="mx-auto max-w-[1200px] px-6">
+<div class="mb-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div>
+<span class="text-sm font-bold uppercase tracking-widest text-primary/60">Craftsmanship</span>
+<h2 class="font-serif text-4xl font-bold text-primary md:text-5xl">The Matcha Lab</h2>
+</div>
+<p class="max-w-xs text-primary/60 italic">Our signature signature drinks, whisked to perfection with premium ceremonial grade matcha.</p>
+</div>
+<div class="flex gap-8 overflow-x-auto pb-8 scrollbar-hide">
+<!-- Drink 1 -->
+<div class="min-w-[300px] group">
+<div class="blob-mask aspect-square w-full overflow-hidden bg-primary/10 transition-transform duration-500 group-hover:scale-105 bg-center bg-cover" data-alt="A purple and green layered blueberry matcha latte" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBF2dXTpxhpma7buVT22lX5fYJg1FOBItg8-RL7pXjclGK35I7-KOEwTRjvRqBeLzGFZ2up3QdEwBB7KRtVdk2JzzeHaStA1OL4filuxmk1Wu_OLegqU4FXM1pr6r0giUsrQaoDA0ZBC6nFL8UPXhkM4Ssek0p3Rlt6FvaHN_rs6PJ63RXFnaJwFLdkkJdDlHvvGAQM3o-vKWe_bh6STF4sVxaGgX1Hz3nsdXzH4Qulob1AnzjMIzinmJKb8HT1GJTlpPdR40AygqvB');">
+</div>
+<div class="mt-6 text-center">
+<h3 class="font-serif text-xl font-bold text-primary">Blueberry Shaken Matcha</h3>
+<p class="text-sm font-medium text-primary/50">Refreshing &amp; Fruity</p>
+</div>
+</div>
+<!-- Drink 2 -->
+<div class="min-w-[300px] group">
+<div class="blob-mask-alt aspect-square w-full overflow-hidden bg-primary/10 transition-transform duration-500 group-hover:scale-105 bg-center bg-cover" data-alt="Iced tea with lavender flowers and creamy white foam" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXHwo-CLdLHZ_8mtL5B9rH0LS-l4isFtd9EIKps7BwFP1f8p151TperjDSwzFToaFoT9c0hhBC9Li1Oh0SA2sR7siKRG8LgPLtEvDDBoOC1Pqj2GgRhRNymDsWpqxriNzoS1MWhDoYkbDWXePLCmn807iL5fl0L49qqfzH-4VC66C8KL3hmKpD2WhkAGj3KGPSO33lEmiYPkCHUMC4oCEJ9WuHhuCVJfNpHsGUE3gnsvTkGw5ZGkqOEDOkPh_Vil-qQIvK0Ix-q6N2');">
+</div>
+<div class="mt-6 text-center">
+<h3 class="font-serif text-xl font-bold text-primary">Lavender Haze Foam</h3>
+<p class="text-sm font-medium text-primary/50">Floral &amp; Creamy</p>
+</div>
+</div>
+<!-- Drink 3 -->
+<div class="min-w-[300px] group">
+<div class="blob-mask-alt-2 aspect-square w-full overflow-hidden bg-primary/10 transition-transform duration-500 group-hover:scale-105 bg-center bg-cover" data-alt="A warm chai latte with cinnamon and spices" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDnNd00bQ63ZZwae5NdfsBiPWHR1ZqnfhX1R86anSgblCcyTj3_SwOgQPx_pmyQeQQut1sb5o4JxnpmUyMPVQhqqmHo0SxxLGR-nq0wG2R_BqKAiMO6jozPWVaOI_3l3DkGjf3_1fbpZSBC3pgjE7C0jvfHQ57dff-usQL4r01isI2JpZVQNp3RARG2AseRc8at9v0G52UhGzKtx6FCVhlHMlDNSEUFD_91Lcd_3V8TwAFTt1XrpiR96uFIIzyYi2J6GoRSA36a27L-');">
+</div>
+<div class="mt-6 text-center">
+<h3 class="font-serif text-xl font-bold text-primary">Golden Spiced Chai</h3>
+<p class="text-sm font-medium text-primary/50">Warm &amp; Aromatic</p>
+</div>
+</div>
+<!-- Drink 4 -->
+<div class="min-w-[300px] group">
+<div class="blob-mask aspect-square w-full overflow-hidden bg-primary/10 transition-transform duration-500 group-hover:scale-105 bg-center bg-cover" data-alt="Bright green matcha drink with coconut milk" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAC0mxIxKZNoXZNaHnc6mYg4qLPwY08pICJqfvUs1xLTflHbpTd_pPoi8f-cB1i2jplBywapFjYXDIkn9lcpRcT50sgv8ZnI4kBBbVr6Oil5L0ziHtoWYF8PYmaqgz3Jh0mZvCgcSCQmB8BKQcDEZCiqGLvQNjmZlI1svv-6Qvr8PqJBm-YgVVttKk7OYzIs9nseJw8NhSzxWY7DElj0vgal1sylGAmOLYLsjBHZ9xoGMvqyX3RMNItuDD0AfOUJXmwYN2MvCr8u2U7');">
+</div>
+<div class="mt-6 text-center">
+<h3 class="font-serif text-xl font-bold text-primary">Emerald Coconut Sky</h3>
+<p class="text-sm font-medium text-primary/50">Exotic &amp; Velvety</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Slow Down (Feature Section) -->
+<section class="relative overflow-hidden py-32" id="slow-down">
+<div class="absolute inset-0 z-0 bg-center bg-cover" data-alt="Cozy cafe interior with velvet armchairs and warm lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCIAdHKgIissylUXLLfPCMwb7ZJ8pk6WQVlar5OA1lTfurKDdcHGa3N8SK0pQuLcCxwHQSmm_3BKKCnG4JacmQIQIOUrYlDnVzut8PRGQqi8szlSvl4klPsl8KaLCU4tGo3Dapr1dMyXEDdHXyCbb-XfWFcHSNtVSwttTjB9mbaBznw4YIwVVal1EmBeH5woIbOGkEPFmOlFsFbBD3DvG9EgEynN8EJFwiMhXOQxHf03JkYNKpSmQkDi_1451M5MkLaNTBlhsEuAG2K');">
+<div class="absolute inset-0 bg-primary/40 backdrop-grayscale-[0.3]"></div>
+</div>
+<div class="relative z-10 mx-auto max-w-[1200px] px-6">
+<div class="max-w-2xl rounded-[3rem] bg-white/10 p-12 backdrop-blur-xl border border-white/20 shadow-2xl">
+<div class="flex flex-col gap-6">
+<h2 class="font-serif text-5xl font-black text-white">Slow Down</h2>
+<p class="text-lg leading-relaxed text-white/90">
+                            Your late-night sanctuary. Find peace in our cozy lounge, designed for quiet work and soulful conversations. We believe the best ideas come after hours, in the soft glow of a perfectly steeped tea.
+                        </p>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div class="flex items-center gap-4 text-white">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+<span class="material-symbols-outlined">nights_stay</span>
+</div>
+<div>
+<p class="font-bold">Open Late</p>
+<p class="text-sm text-white/70">Until 2 AM nightly</p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-white">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+<span class="material-symbols-outlined">do_not_disturb_on</span>
+</div>
+<div>
+<p class="font-bold">Quiet Zones</p>
+<p class="text-sm text-white/70">Dedicated focus areas</p>
+</div>
+</div>
+</div>
+<button class="mt-4 flex h-12 items-center justify-center self-start rounded-full bg-white px-8 text-sm font-bold text-primary transition-all hover:bg-parchment">
+                            Learn About Our Space
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Snapshot -->
+<section class="py-24" id="menu">
+<div class="mx-auto max-w-[900px] px-6">
+<div class="mb-16 text-center">
+<h2 class="font-serif text-4xl font-bold text-primary">Artisanal Selection</h2>
+<div class="mx-auto mt-4 h-1 w-24 rounded-full bg-primary/20"></div>
+</div>
+<div class="grid grid-cols-1 gap-16 md:grid-cols-2">
+<!-- Category 1 -->
+<div>
+<div class="mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">eco</span>
+<h3 class="font-serif text-2xl font-bold text-primary">Matcha Classics</h3>
+</div>
+<ul class="flex flex-col gap-6">
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Ceremonial Grade Pour</p>
+<p class="text-xs text-primary/60">Traditional whisked hot matcha</p>
+</div>
+<span class="font-bold text-primary">$7.50</span>
+</li>
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Rosewater Matcha Latte</p>
+<p class="text-xs text-primary/60">Delicate floral infusion</p>
+</div>
+<span class="font-bold text-primary">$8.00</span>
+</li>
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Yuzu Matcha Tonic</p>
+<p class="text-xs text-primary/60">Citrus sparkle with a caffeine kick</p>
+</div>
+<span class="font-bold text-primary">$7.25</span>
+</li>
+</ul>
+</div>
+<!-- Category 2 -->
+<div>
+<div class="mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">spa</span>
+<h3 class="font-serif text-2xl font-bold text-primary">Botanical Infusions</h3>
+</div>
+<ul class="flex flex-col gap-6">
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Night Blooming Jasmine</p>
+<p class="text-xs text-primary/60">Rare harvest white tea base</p>
+</div>
+<span class="font-bold text-primary">$6.50</span>
+</li>
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Honeybush &amp; Sage</p>
+<p class="text-xs text-primary/60">Caffeine-free, herbal warmth</p>
+</div>
+<span class="font-bold text-primary">$6.00</span>
+</li>
+<li class="flex justify-between border-b border-primary/10 pb-2">
+<div>
+<p class="font-bold text-primary">Spiced Apple Hibiscus</p>
+<p class="text-xs text-primary/60">Tart, spicy, and served hot</p>
+</div>
+<span class="font-bold text-primary">$6.75</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<button class="flex h-14 items-center justify-center rounded-full border-2 border-primary bg-primary px-10 text-base font-bold text-white shadow-xl transition-all hover:bg-transparent hover:text-primary">
+                        View Full Menu
+                    </button>
+</div>
+</div>
+</section>
+<!-- Location & Footer -->
+<footer class="bg-primary pt-24 pb-12 text-white" id="location">
+<div class="mx-auto max-w-[1200px] px-6">
+<div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+<div class="flex flex-col gap-8">
+<div>
+<h2 class="font-serif text-4xl font-bold">Find the Oasis</h2>
+<p class="mt-4 text-white/70">Located in the heart of the arts district, just steps away from the midnight bustle.</p>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined mt-1">location_on</span>
+<p>124 Blossom Lane, <br/>Arts District, Metropolis 10101</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined mt-1">schedule</span>
+<div>
+<p>Mon - Thu: 8 AM - 12 AM</p>
+<p>Fri - Sun: 10 AM - 2 AM</p>
+</div>
+</div>
+</div>
+<div class="flex gap-4">
+<a class="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-white/20" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div class="h-80 w-full overflow-hidden rounded-[3rem] shadow-2xl relative">
+<div class="absolute inset-0 bg-primary/20 bg-center bg-cover" data-alt="Modern map illustration showing the city layout" data-location="Metropolis Arts District" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7MrbNiS4ebuivOJj1AOHkCG6swhkw1nNYx3AoLLD2thMiKxkeb8SQAuDgZouCkfI7jDpo0fVg5mJJfRkkBKyJpwTsUnflF8U_uQJeAtEPLqgQzfuQ4SIEVkBgk3f9tNWn-2hAJHDmX-wo0PFQ-H_1aWbYTOw1YkzBJO28jo3lI_CsTeL5mN5vzHaOgzebJO5CTDyzrPU4EgsPDUl9C0cx86NBkO-lJKhrwqh6DzhxT-BAoSnBhnrqOzbQ6wr1L1Dwdg4ccL6Y8JJq');">
+</div>
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative flex h-12 w-12 items-center justify-center">
+<div class="absolute inset-0 animate-ping rounded-full bg-white/40"></div>
+<div class="z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white text-primary shadow-lg">
+<span class="material-symbols-outlined">eco</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-24 flex flex-col items-center justify-between gap-8 border-t border-white/10 pt-12 md:flex-row">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<div class="flex h-6 w-6 items-center justify-center rounded-full bg-white text-primary">
+<span class="material-symbols-outlined text-[14px]">local_florist</span>
+</div>
+<p class="text-sm font-bold opacity-80 uppercase tracking-widest">3 Blossoms Cafe</p>
+</div>
+<p class="text-xs text-white/50">© 2024. All rights reserved.</p>
+</div>
+<!-- Cat-Friendly Badge -->
+<div class="flex items-center gap-3 rounded-full bg-white/5 py-2 pl-2 pr-4 backdrop-blur-sm border border-white/10">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10">
+<span class="material-symbols-outlined">pets</span>
+</div>
+<div>
+<p class="text-xs font-bold leading-none uppercase tracking-tighter">Certified</p>
+<p class="text-[10px] text-white/50 uppercase">Cat-Friendly Space</p>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</main>
+</body></html>
